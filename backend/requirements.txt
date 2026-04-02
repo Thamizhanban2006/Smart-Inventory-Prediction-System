@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+motor
+pydantic[email]
+python-dotenv
+scikit-learn
+pandas
+numpy
+joblib
+httpx
